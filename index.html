@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Personal Site</title>
+  <meta name="description" content="Personal website and portfolio" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='58' fill='%230D6EFD'/%3E%3Ctext x='60' y='76' font-family='Arial' font-size='64' text-anchor='middle' fill='white'%3E%3C![CDATA[%F0%9F%8C%90]]%3E%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root{
+      --bg:#0b0d12;--fg:#e6e8ef;--muted:#a7b0c0;--card:#11141b;--accent:#4f8cff;--accent-2:#22d3ee;--ring:#334155;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b0d12,#0f1420 40%,#0b0d12);color:var(--fg)}
+    a{color:var(--fg);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(11,13,18,.7);backdrop-filter:blur(10px);border-bottom:1px solid #1f2532;z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.4px}
+    .brand .logo{width:36px;height:36px;border-radius:12px;background:conic-gradient(from 200deg,var(--accent),var(--accent-2));display:grid;place-items:center;box-shadow:0 6px 22px rgba(79,140,255,.35)}
+    .brand .logo span{font-weight:900}
+    .nav a{opacity:.85}
+    .links{display:flex;gap:18px;align-items:center}
+    .btn{padding:10px 14px;border:1px solid var(--ring);border-radius:12px;background:transparent;transition:.2s;display:inline-flex;align-items:center;gap:8px}
+    .btn:hover{transform:translateY(-1px);border-color:var(--accent)}/* hero */
+.hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:28px;padding-top:42px;padding-bottom:32px}
+.title{font-size:clamp(28px,6vw,56px);line-height:1.05;margin:0}
+.subtitle{color:var(--muted);font-size:clamp(14px,2.5vw,18px)}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--ring);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+.cta{display:flex;gap:12px;margin-top:18px}
+.primary{background:var(--accent);border-color:transparent;color:#fff;box-shadow:0 10px 30px rgba(79,140,255,.35)}
+.primary:hover{filter:brightness(1.05)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.card{background:linear-gradient(180deg,#0f1420,#0a0e15);border:1px solid #1c2230;border-radius:18px;padding:18px;min-height:140px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.card h3{margin:0 0 8px 0}
+.muted{color:var(--muted)}
+
+/* section */
+section{padding:28px 0;border-top:1px solid #161b26}
+section h2{font-size:28px;margin:0 0 12px 0}
+
+/* footer */
+footer{border-top:1px solid #161b26;padding:24px 0;color:var(--muted)}
+
+/* responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .links{display:none}
+  .grid{grid-template-columns:1fr}
+  .cta{flex-wrap:wrap}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"><span>◆</span></div>
+        <span id="brandName">Your Name</span>
+      </div>
+      <nav class="links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+        <button class="btn" id="themeToggle" aria-label="Toggle theme">🌓 Theme</button>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <div class="hero">
+      <div>
+        <span class="pill">Portfolio • Resume • Contact</span>
+        <h1 class="title">Hi, I'm <span id="heroName">Your Name</span> — a builder who ships clean, useful things.</h1>
+        <p class="subtitle">Replace this text with a one–sentence description of who you are and what you do. Keep it short and specific so people remember you.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Contact Me</a>
+          <a class="btn" href="#work">See My Work</a>
+          <a class="btn" href="resume.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <div class="card" style="min-height:240px;display:grid;place-items:center;text-align:center">
+        <div>
+          <h3 style="margin-bottom:6px">Quick Links</h3>
+          <p class="muted" style="margin-top:0">Add your profiles here</p>
+          <p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+            <a class="btn" href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+            <a class="btn" href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+            <a class="btn" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+          </p>
+        </div>
+      </div>
+    </div><section id="about">
+  <h2>About</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Who I Am</h3>
+      <p class="muted">Write a short bio here. Mention your location, what you love building, and one fun fact. Keep it 3–4 sentences.</p>
+    </div>
+    <div class="card">
+      <h3>Skills</h3>
+      <p class="muted">List the tools you use: HTML, CSS, JavaScript, React, Figma, Photoshop, etc.</p>
+    </div>
+    <div class="card">
+      <h3>Highlights</h3>
+      <ul class="muted" style="margin:0 0 0 18px">
+        <li>🏆 Notable achievement</li>
+        <li>🚀 Project that helped people</li>
+        <li>🤝 Brands or teams you've worked with</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Work</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Project One</h3>
+      <p class="muted">Describe what it is, what you did, and the result. Add a link below.</p>
+      <p><a class="btn" href="#" target="_blank" rel="noreferrer">Open Project</a></p>
+    </article>
+    <article class="card">
+      <h3>Project Two</h3>
+      <p class="muted">Another project with a short description and a link.</p>
+      <p><a class="btn" href="#" target="_blank" rel="noreferrer">Open Project</a></p>
+    </article>
+    <article class="card">
+      <h3>Project Three</h3>
+      <p class="muted">You can duplicate cards to add more items.</p>
+      <p><a class="btn" href="#" target="_blank" rel="noreferrer">Open Project</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Say Hello</h3>
+      <form class="muted" onsubmit="sendEmail(event)">
+        <div style="display:grid;gap:10px">
+          <input aria-label="Your name" required placeholder="Your name" style="padding:12px 14px;border-radius:12px;border:1px solid var(--ring);background:#0a0f17;color:var(--fg)">
+          <input id="email" type="email" aria-label="Email" required placeholder="Email address" style="padding:12px 14px;border-radius:12px;border:1px solid var(--ring);background:#0a0f17;color:var(--fg)">
+          <textarea id="message" required placeholder="Your message" rows="4" style="padding:12px 14px;border-radius:12px;border:1px solid var(--ring);background:#0a0f17;color:var(--fg)"></textarea>
+          <button class="btn primary" type="submit">Send</button>
+        </div>
+      </form>
+    </div>
+    <div class="card">
+      <h3>Direct</h3>
+      <p class="muted">Email: <a href="mailto:hello@example.com">hello@example.com</a><br>Phone: <a href="tel:+639000000000">+63 900 000 0000</a></p>
+      <p class="muted">Address: Your City, Philippines</p>
+    </div>
+    <div class="card">
+      <h3>Availability</h3>
+      <p class="muted">Open for freelance and collaborations. Based in PH; happy to work remote.</p>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container">© <span id="year"></span> <span id="footName">Your Name</span>. All rights reserved.</div>
+  </footer>  <script>
+    // Update name in multiple places once
+    const storedName = localStorage.getItem('myName');
+    if(storedName){
+      document.querySelectorAll('#brandName,#heroName,#footName').forEach(el=>el.textContent=storedName);
+    }
+    // Toggle theme (adds a subtle light mode)
+    const btn = document.getElementById('themeToggle');
+    let light = false;
+    btn.addEventListener('click',()=>{
+      light = !light;
+      document.body.style.background = light ? '#f6f8ff' : 'linear-gradient(180deg,#0b0d12,#0f1420 40%,#0b0d12)';
+      document.body.style.color = light ? '#0b1220' : 'var(--fg)';
+    });
+    // Contact form (mailto:)
+    function sendEmail(e){
+      e.preventDefault();
+      const to = 'hello@example.com'; // <-- change this to your email
+      const subject = encodeURIComponent('Website inquiry');
+      const body = encodeURIComponent(document.getElementById('message').value + '\n\n— sent from my site');
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+    }
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
